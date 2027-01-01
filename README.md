@@ -1,5 +1,7 @@
 # Agents, Plainly: free templates
 
+**Updated 1 January 2027.** Microsoft raised the UK price of a 25,000-credit pack from £153.80 to £192.20 a month. Both sheets use the new price.
+
 Sheets and checklists that go with the films on [Agents, Plainly](https://www.youtube.com/@agentsplainly).
 
 ## Credits or licences sheet
@@ -12,7 +14,7 @@ If your staff already have Microsoft 365 Copilot licences, a standard-harness ag
 2. Read the monthly cost of each choice.
 3. Read the number of questions per person where licences become cheaper.
 
-It covers staff agents only, not agents for customers. UK licence price: [Microsoft 365 Copilot pricing](https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing), checked 31 December 2026, before VAT.
+It covers staff agents only, not agents for customers. UK licence price: [Microsoft 365 Copilot pricing](https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing), checked 1 January 2027, before VAT. Credits are priced at pay as you go, £0.0076 each in the UK ([Azure price list](https://azure.microsoft.com/en-gb/pricing/details/copilot-studio/)), which now costs slightly less than a pack.
 
 ## Agent cost sheet
 
@@ -25,7 +27,7 @@ Works out what a Copilot Studio agent will cost a month, before anyone builds it
 3. Read the cost at the bottom.
 4. Run a small pilot, then replace your guesses with real numbers.
 
-The example company is made up. Rates and the UK list price were checked on 31 December 2026, before VAT:
+The example company is made up. Rates were checked on 31 December 2026 and the UK pack price on 1 January 2027, before VAT:
 
 - [Copilot Credit rates](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management)
 - [Harnesses and when billing starts](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-credit-overview)
