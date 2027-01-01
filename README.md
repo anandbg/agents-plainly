@@ -31,7 +31,7 @@ If your staff already have Microsoft 365 Copilot licences, a standard-harness ag
 2. Read the monthly cost of each choice.
 3. Read the number of questions per person where licences become cheaper.
 
-It covers staff agents only, not agents for customers. UK licence price: [Microsoft 365 Copilot pricing](https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing), checked 1 January 2027, before VAT. Credits are priced at pay as you go, £0.0076 each in the UK ([Azure price list](https://azure.microsoft.com/en-gb/pricing/details/copilot-studio/)), which now costs slightly less than a pack.
+It covers staff agents only, not agents for customers. UK licence price: [Microsoft 365 Copilot pricing](https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing), checked 1 January 2027, before VAT. Credits are priced at pay as you go, £0.0078 each in the UK ([Azure price list](https://azure.microsoft.com/en-gb/pricing/details/copilot-studio/)), which now costs about the same as a full pack. The pound price follows the dollar, so check it first.
 
 ## Agent cost sheet
 
