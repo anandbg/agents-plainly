@@ -2,6 +2,8 @@
 
 **Updated 1 January 2027.** Microsoft raised the UK price of a 25,000-credit pack from £153.80 to £192.20 a month. Both sheets use the new price.
 
+**[Microsoft AI at work: what you can use, what's going, what's coming](https://anandbg.github.io/agents-plainly/)**. Plain-English entries, checked against Microsoft's pages every day. Started 1 January 2027, and filling up this week.
+
 Sheets and checklists that go with the films on [Agents, Plainly](https://www.youtube.com/@agentsplainly).
 
 ## Twenty questions before staff use your agent
