@@ -4,6 +4,23 @@
 
 Sheets and checklists that go with the films on [Agents, Plainly](https://www.youtube.com/@agentsplainly).
 
+## Twenty questions before staff use your agent
+
+[Download twenty-questions.xlsx](twenty-questions.xlsx)
+
+1. Change the sample questions to your own.
+2. Write the right answers before you ask the agent.
+3. Ask, then mark each one Pass or Fail.
+4. After any fix, ask all twenty again. The sheet has room for three rounds.
+
+It says whether the agent is ready, and a wrong answer on something serious stops the launch.
+
+## Microsoft's AI names, on one page
+
+[Download microsoft-ai-names-one-page.pdf](microsoft-ai-names-one-page.pdf)
+
+Copilot, Copilot Studio, Foundry, Work IQ, Agent 365 and the rest, sorted by the job each one does. Checked against Microsoft Learn on 1 January 2027.
+
 ## Credits or licences sheet
 
 [Download credits-or-licences.xlsx](credits-or-licences.xlsx)
