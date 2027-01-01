@@ -2,6 +2,18 @@
 
 Sheets and checklists that go with the films on [Agents, Plainly](https://www.youtube.com/@agentsplainly).
 
+## Credits or licences sheet
+
+[Download credits-or-licences.xlsx](credits-or-licences.xlsx)
+
+If your staff already have Microsoft 365 Copilot licences, a standard-harness agent for them costs no credits, within fair use. This sheet is for everyone else: it shows when paying by credits costs more than buying licences.
+
+1. Change the yellow cells: people, questions, searches, tokens, prices.
+2. Read the monthly cost of each choice.
+3. Read the number of questions per person where licences become cheaper.
+
+It covers staff agents only, not agents for customers. UK licence price: [Microsoft 365 Copilot pricing](https://www.microsoft.com/en-gb/microsoft-365-copilot/pricing), checked 31 December 2026, before VAT.
+
 ## Agent cost sheet
 
 [Download agent-cost-sheet.xlsx](agent-cost-sheet.xlsx)
