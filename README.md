@@ -23,6 +23,18 @@ It says whether the agent is ready, and a wrong answer on something serious stop
 
 Copilot, Copilot Studio, Foundry, Work IQ, Agent 365 and the rest, sorted by the job each one does. Checked against Microsoft Learn on 1 January 2027.
 
+## Switch an AI agent off safely
+
+[Download switch-an-agent-off-checklist.pdf](switch-an-agent-off-checklist.pdf)
+
+One page to tick off in order, for an agent made in Agent Builder or Copilot Studio. Save the chats you need before the two-week wait, and delete last. It goes with the film [Who Looks After Your AI Agent When Its Builder Leaves?](https://youtu.be/aUbdrqsMQyE). Checked against Microsoft's pages on 2 January 2027. Not tried in a live organisation.
+
+## Move old SharePoint and OneDrive agents by the end of March 2027
+
+[Download sharepoint-agent-move-checklist.pdf](sharepoint-agent-move-checklist.pdf)
+
+For agents saved as a file ending in .agent, which stop answering after March. It includes what to do for staff without a paid Copilot licence. The Agent chat web part it uses is in preview. Checked against Microsoft's pages on 2 January 2027. Not tried in a live organisation.
+
 ## Credits or licences sheet
 
 [Download credits-or-licences.xlsx](credits-or-licences.xlsx)
